@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloudflare — Síť, která stojí mezi vámi a internetem</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <span class="nav__logo">cloudflare<span class="nav__dot">.</span></span>
+      <div class="nav__links">
+        <a href="#co-je">Co je Cloudflare</a>
+        <a href="#k-cemu">K čemu slouží</a>
+        <a href="#sluzby">Služby</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero__map" aria-hidden="true">
+      <svg viewBox="0 0 800 400" class="hero__svg">
+        <g class="edge-lines">
+          <line x1="120" y1="80" x2="400" y2="200" />
+          <line x1="680" y1="60" x2="400" y2="200" />
+          <line x1="100" y1="320" x2="400" y2="200" />
+          <line x1="720" y1="340" x2="400" y2="200" />
+          <line x1="400" y1="40" x2="400" y2="200" />
+          <line x1="400" y1="360" x2="400" y2="200" />
+        </g>
+        <g class="edge-nodes">
+          <circle cx="120" cy="80" r="5" />
+          <circle cx="680" cy="60" r="5" />
+          <circle cx="100" cy="320" r="5" />
+          <circle cx="720" cy="340" r="5" />
+          <circle cx="400" cy="40" r="5" />
+          <circle cx="400" cy="360" r="5" />
+          <circle cx="400" cy="200" r="9" class="edge-nodes__core" />
+        </g>
+      </svg>
+    </div>
+
+    <div class="hero__content">
+      <p class="eyebrow">Globální edge síť</p>
+      <h1>Cloudflare stojí<br>mezi vaším webem<br><span class="hero__accent">a celým internetem.</span></h1>
+      <p class="hero__lead">
+        Síť datových center rozmístěná po celém světě, která zrychluje
+        načítání stránek a filtruje škodlivý provoz dřív, než se
+        dostane k vašemu serveru.
+      </p>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="section" id="co-je">
+      <div class="section__head">
+        <p class="eyebrow">Co je Cloudflare</p>
+        <h2>Mezivrstva internetu</h2>
+      </div>
+      <div class="section__body">
+        <p>
+          Cloudflare je globální síť datových center a poskytovatel
+          internetových bezpečnostních a výkonnostních služeb. Funguje
+          jako prostředník mezi uživateli a webovými servery — zrychluje
+          načítání stránek a chrání je před útoky.
+        </p>
+        <p>
+          Sídlí v USA a patří mezi největší poskytovatele tohoto typu
+          na světě. Každý požadavek na webovou stránku tak může nejprve
+          projít touto sítí, než dorazí na cílový server.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="k-cemu">
+      <div class="section__head">
+        <p class="eyebrow">K čemu slouží</p>
+        <h2>Rychlejší, bezpečnější, stabilnější</h2>
+      </div>
+      <div class="section__body">
+        <p>
+          Cloudflare slouží k tomu, aby webové stránky byly rychlejší,
+          bezpečnější a stabilnější. Díky síti serverů po celém světě
+          se obsah stránky doručuje uživateli z nejbližšího serveru,
+          což zkracuje dobu načítání.
+        </p>
+        <p>
+          Zároveň filtruje škodlivý provoz, například DDoS útoky, a
+          šifruje komunikaci pomocí SSL/TLS — funguje tak i jako
+          ochrana proti hackerům.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="sluzby">
+      <div class="section__head">
+        <p class="eyebrow">Vybrané služby</p>
+        <h2>Pět vrstev sítě</h2>
+      </div>
+
+      <div class="services">
+        <article class="service">
+          <span class="service__index">CDN</span>
+          <h3>Content Delivery Network</h3>
+          <p>Ukládá kopie webového obsahu na servery po celém světě pro rychlejší načítání stránek.</p>
+        </article>
+
+        <article class="service">
+          <span class="service__index">DDoS</span>
+          <h3>DDoS Protection</h3>
+          <p>Chrání web před přetížením škodlivým provozem z útoků.</p>
+        </article>
+
+        <article class="service">
+          <span class="service__index">DNS</span>
+          <h3>DNS služba</h3>
+          <p>Rychle a bezpečně překládá doménová jména na IP adresy.</p>
+        </article>
+
+        <article class="service">
+          <span class="service__index">TLS</span>
+          <h3>SSL/TLS šifrování</h3>
+          <p>Zajišťuje šifrované HTTPS spojení mezi uživatelem a serverem.</p>
+        </article>
+
+        <article class="service">
+          <span class="service__index">WAF</span>
+          <h3>Web Application Firewall</h3>
+          <p>Filtruje a blokuje škodlivé požadavky směrované na webovou aplikaci.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Vytvořeno jako přehledová one-page o službě Cloudflare.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
